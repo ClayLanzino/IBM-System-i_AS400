@@ -1,4 +1,5 @@
 # Python – IBM i (AS400) Payroll Interface
+![Repo Views](https://komarev.com/ghpvc/?username=ClayLanzino-ibmi-payroll&color=052FAD&style=for-the-badge&label=REPO+VIEWS)
 
 A Python-based automation tool that bridges a Windows PC and an IBM i (AS400) server to process payroll data efficiently. The system reads employee salaries from an '.xls' file, converts them to '.csv', and automatically updates the records in the IBM DB2/400 database.
 
